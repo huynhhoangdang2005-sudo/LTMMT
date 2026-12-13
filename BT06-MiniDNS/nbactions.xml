@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+  <action>
+    <actionName>run</actionName>
+    <recursive>false</recursive>
+    <goals>
+      <goal>process-classes</goal>
+      <goal>exec:java</goal>
+    </goals>
+    <properties>
+      <exec.mainClass>vn.edu.socket.minidns.MiniDnsClient</exec.mainClass>
+      <exec.appArgs>06 100.70.94.122 6060 6061 shell</exec.appArgs>
+      <Env.JAVA_HOME>/Applications/Netbeans.app/Contents/Home</Env.JAVA_HOME>
+    </properties>
+  </action>
+  <profiles>
+    <profile>
+      <id>macbook-client</id>
+      <actions>
+        <action>
+          <actionName>run</actionName>
+          <displayName>Run Mini DNS Client</displayName>
+          <goals>
+            <goal>process-classes</goal>
+            <goal>exec:java</goal>
+          </goals>
+          <properties>
+            <exec.mainClass>vn.edu.socket.minidns.MiniDnsClient</exec.mainClass>
+            <exec.appArgs>06 100.70.94.122 6060 6061 shell</exec.appArgs>
+          </properties>
+        </action>
+      </actions>
+    </profile>
+    <profile>
+      <id>windows-client</id>
+      <actions>
+        <action>
+          <actionName>run</actionName>
+          <displayName>Run Mini DNS Client</displayName>
+          <goals>
+            <goal>process-classes</goal>
+            <goal>exec:java</goal>
+          </goals>
+          <properties>
+            <exec.mainClass>vn.edu.socket.minidns.MiniDnsClient</exec.mainClass>
+            <exec.appArgs>06 100.70.94.122 6060 6061 shell</exec.appArgs>
+          </properties>
+        </action>
+      </actions>
+    </profile>
+  </profiles>
+</actions>
