@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+  <action>
+    <actionName>run</actionName>
+    <recursive>false</recursive>
+    <goals>
+      <goal>process-classes</goal>
+      <goal>exec:java</goal>
+    </goals>
+    <properties>
+      <exec.mainClass>vn.edu.socket.minidns.MiniDnsClient</exec.mainClass>
+      <exec.appArgs>06 SERVER_TAILSCALE_IP 6060 6061 shell</exec.appArgs>
+    </properties>
+  </action>
+  <profiles>
+    <profile>
+      <id>macbook-client</id>
+      <actions>
+        <action>
+          <actionName>run</actionName>
+          <displayName>Run Mini DNS Client</displayName>
+          <goals>
+            <goal>process-classes</goal>
+            <goal>exec:java</goal>
+          </goals>
+          <properties>
+            <exec.mainClass>vn.edu.socket.minidns.MiniDnsClient</exec.mainClass>
+            <exec.appArgs>06 SERVER_TAILSCALE_IP 6060 6061 shell</exec.appArgs>
+          </properties>
+        </action>
+      </actions>
+    </profile>
+    <profile>
+      <id>windows-client</id>
+      <actions>
+        <action>
+          <actionName>run</actionName>
+          <displayName>Run Mini DNS Client</displayName>
+          <goals>
+            <goal>process-classes</goal>
+            <goal>exec:java</goal>
+          </goals>
+          <properties>
+            <exec.mainClass>vn.edu.socket.minidns.MiniDnsClient</exec.mainClass>
+            <exec.appArgs>06 SERVER_TAILSCALE_IP 6060 6061 shell</exec.appArgs>
+          </properties>
+        </action>
+      </actions>
+    </profile>
+  </profiles>
+</actions>

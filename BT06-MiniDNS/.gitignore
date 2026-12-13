@@ -1,0 +1,6 @@
+/target/
+/out/
+*.class
+*.jar
+.DS_Store
+bt06_benchmark_*.csv

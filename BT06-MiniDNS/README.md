@@ -11,7 +11,7 @@ Theo đề, nhóm 06 dùng TCP `6060`, UDP `6061`; mọi yêu cầu/phản hồi
 Mở NetBeans, chọn **File → Open Project**, rồi chọn thư mục `BT06-MiniDNS` (thư mục có `pom.xml`). Cần JDK 17+ và Maven được NetBeans bật.
 
 - **Mac (server):** chọn cấu hình `default` nếu NetBeans hiển thị bộ chọn cấu hình, rồi bấm **Run Project**. `nbactions.xml` cấu hình Run để chạy `MiniDnsServer` với mã nhóm 06.
-- **MacBook khác (client):** chép cả thư mục project sang MacBook, cài Java 17+, NetBeans và Tailscale, đăng nhập cùng tailnet với server, mở project trong NetBeans, chọn cấu hình **macbook-client**, rồi bấm **Run Project**. Cấu hình này chạy `MiniDnsClient` trỏ đến Tailscale IP của máy server (`SERVER_TAILSCALE_IP` hiện tại) và mở shell tương tác. Nếu IP server đổi, sửa IP trong `exec.appArgs` của cấu hình `macbook-client` trong `nbactions.xml`.
+- **MacBook khác (client):** chép cả thư mục project sang MacBook, cài Java 17+, NetBeans và Tailscale, đăng nhập cùng tailnet với server, mở project trong NetBeans, chọn cấu hình **macbook-client**, rồi bấm **Run Project**. Cấu hình này chạy `MiniDnsClient` trỏ đến Tailscale IP của máy server (`SERVER_TAILSCALE_IP`; thay bằng IP hiện tại của máy chủ) và mở shell tương tác. Nếu IP server đổi, sửa IP trong `exec.appArgs` của cấu hình `macbook-client` trong `nbactions.xml`.
 - **Windows (client tùy chọn):** dùng cấu hình `windows-client` tương tự nếu cần đổi lại laptop Windows.
 - Trong cửa sổ Output của client, chọn số trong menu để đăng ký IP Tailscale (IPv4, IPv6 hoặc cả hai cho cùng tên), tra cứu tên, ping IP, kết nối TCP, xem bản ghi hoặc đo thời gian. Chọn `0` để dừng client.
 
